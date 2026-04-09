@@ -1,6 +1,6 @@
 package it.unicam.universita.mdp2526;
 
-import java.lang.invoke.StringConcatFactory;
+import java.awt.image.AffineTransformOp;
 import java.util.Random;
 
 public class Professore extends Persona implements Valutatore{
@@ -17,9 +17,10 @@ public void getNomeCompleto(){
         System.out.println(this.getNome()+this.getCognome());// qui bisogna usare i metodi getter e setter almeno che io non modifichi i campi nella classe con protected
     }
     @Override
-    public int assegnaVoto(Studente studente ){
-        Random random = null;
-        int voto= random.nextInt(31);
+    public int assegnaVoto(Studente studente){
+
+Random rm = new Random();
+        int voto= rm.nextInt(31);
         return voto;
     }
 
