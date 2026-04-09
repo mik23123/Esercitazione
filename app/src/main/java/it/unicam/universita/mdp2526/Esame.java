@@ -1,0 +1,16 @@
+package it.unicam.universita.mdp2526;
+
+public class Esame  {
+    private String nome;
+    private Valutatore valutatore;
+    public Esame (String nome,Valutatore valutatore){
+        this.nome=nome;
+        this.valutatore=valutatore;
+    }
+
+    public void sostieniEsame(Studente studente){
+        int voto= valutatore.assegnaVoto(studente);
+
+        System.out.println(voto);
+    }
+}
